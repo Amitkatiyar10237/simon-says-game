@@ -1,0 +1,61 @@
+body {
+  text-align: center;
+}
+
+.btn{
+  height: 150px;
+  width: 100%;
+  border-radius: 20%;
+  border: 10px solid black;
+  margin: 2rem;
+  aspect-ratio: 1/1;
+}
+
+.btn-container{
+  height: 90%;
+  max-width: 500px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  justify-content: center;
+}
+.red{
+  background-color: #d95980;
+}
+
+.yellow{
+  background-color: #f99b45;
+}
+
+.green {
+  background-color: #63aac0;;
+}
+
+.purple{
+  background-color: #819ff9;
+}
+
+.gameflash {
+  background-color: white;
+}
+
+.userflash {
+  background-color: green;
+}
+
+@media (max-width: 600px){
+  h1 {
+    font-size: 28px;
+  }
+  h2 {
+    font-size: 18px;
+  }
+  .btn-container {
+    width: 90%;
+    gap: 10px;
+  }
+  .btn {
+    border-radius: 15px;
+  }
+}
